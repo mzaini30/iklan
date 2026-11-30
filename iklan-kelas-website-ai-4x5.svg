@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <defs>
+    <radialGradient id="radial-gradient-1" cx="900" cy="200" r="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dbeafe" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="160" cy="1180" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d1fae5" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="filter-1" filterUnits="userSpaceOnUse" x="37.25" y="420.25" width="1005.5" height="161.5" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dx="0" dy="8" result="shadow"/><feFlood flood-color="#0f172a" flood-opacity="0.07"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-1" x1="146" y1="527" x2="94" y2="475" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eff6ff"/>
+      <stop offset="1" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="796" y1="501" x2="990" y2="501" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#4f46e5"/>
+    </linearGradient>
+    <filter id="filter-2" filterUnits="userSpaceOnUse" x="24.25" y="550.25" width="1031.5" height="373.5" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="11"/><feOffset dx="0" dy="12" result="shadow"/><feFlood flood-color="#0f172a" flood-opacity="0.08"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-3" x1="888" y1="898" x2="616" y2="626" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eff6ff"/>
+      <stop offset="1" stop-color="#e0e7ff"/>
+    </linearGradient>
+    <filter id="filter-3" filterUnits="userSpaceOnUse" x="42.25" y="892.25" width="355.5" height="231.5" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dx="0" dy="6" result="shadow"/><feFlood flood-color="#0f172a" flood-opacity="0.06"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="filter-4" filterUnits="userSpaceOnUse" x="362.25" y="892.25" width="355.5" height="231.5" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dx="0" dy="6" result="shadow"/><feFlood flood-color="#0f172a" flood-opacity="0.06"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="filter-5" filterUnits="userSpaceOnUse" x="682.25" y="892.25" width="355.5" height="231.5" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dx="0" dy="6" result="shadow"/><feFlood flood-color="#0f172a" flood-opacity="0.06"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="filter-6" filterUnits="userSpaceOnUse" x="30" y="1084" width="1020" height="236" data-vc-blend="multiply" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dx="0" dy="10" result="shadow"/><feFlood flood-color="#0f172a" flood-opacity="0.12"/><feComposite in2="shadow" operator="in" result="paint"/><feMerge><feMergeNode in="paint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="linear-gradient-4" x1="812" y1="1474" x2="268" y2="930" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="694" y1="1190" x2="968" y2="1190" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <title>Poster 4x5 (Feed/Ads)</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="Canvas_Background" data-name="Canvas Background" x="0" y="0" width="1080" height="1350" fill="#f8fafc"/>
+    <circle id="Top_Glow" data-name="Top Glow" cx="900" cy="200" r="380" fill="url(#radial-gradient-1)"/>
+    <circle id="Bottom_Glow" data-name="Bottom Glow" cx="160" cy="1180" r="340" fill="url(#radial-gradient-2)"/>
+    <line x1="72" y1="0" x2="72" y2="1350" fill="none" stroke="#e2e8f0" stroke-miterlimit="10" opacity="0.55"/>
+    <line x1="540" y1="0" x2="540" y2="1350" fill="none" stroke="#e2e8f0" stroke-miterlimit="10" opacity="0.4"/>
+    <line x1="1008" y1="0" x2="1008" y2="1350" fill="none" stroke="#e2e8f0" stroke-miterlimit="10" opacity="0.55"/>
+    <line x1="0" y1="130" x2="1080" y2="130" fill="none" stroke="#e2e8f0" stroke-miterlimit="10" opacity="0.55"/>
+    <line x1="0" y1="895" x2="1080" y2="895" fill="none" stroke="#e2e8f0" stroke-miterlimit="10" opacity="0.45"/>
+    <g filter="url(#filter-1)">
+      <path id="Prompt_Bar_Card" data-name="Prompt Bar Card" d="M92 455 L988 455 C999.046 455 1008 463.954 1008 475 L1008 527 C1008 538.046 999.046 547 988 547 L92 547 C80.954 547 72 538.046 72 527 L72 475 C72 463.954 80.954 455 92 455 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-miterlimit="10"/>
+    </g>
+    <circle id="Prompt_Icon_Circle" data-name="Prompt Icon Circle" cx="120" cy="501" r="26" fill="url(#linear-gradient-1)"/>
+    <polygon id="Prompt_Sparkle_Main" data-name="Prompt Sparkle Main" points="120,487 123.5,497.5 134,501 123.5,504.5 120,515 116.5,504.5 106,501 116.5,497.5" fill="#2563eb"/>
+    <path id="Generate_Button" data-name="Generate Button" d="M810 473 L976 473 C983.732 473 990 479.268 990 487 L990 515 C990 522.732 983.732 529 976 529 L810 529 C802.268 529 796 522.732 796 515 L796 487 C796 479.268 802.268 473 810 473 Z" fill="url(#linear-gradient-2)"/>
+    <line x1="540" y1="549" x2="540" y2="598" fill="none" stroke="#93c5fd" stroke-width="2" stroke-miterlimit="10" stroke-dasharray="5 5"/>
+    <path id="Connector_Pill" data-name="Connector Pill" d="M432 560 L648 560 C655.732 560 662 566.268 662 574 L662 574 C662 581.732 655.732 588 648 588 L432 588 C424.268 588 418 581.732 418 574 L418 574 C418 566.268 424.268 560 432 560 Z" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5" stroke-miterlimit="10"/>
+    <g filter="url(#filter-2)">
+      <path id="Browser_Mockup_Card" data-name="Browser Mockup Card" d="M94 598 L986 598 C998.15 598 1008 607.85 1008 620 L1008 854 C1008 866.15 998.15 876 986 876 L94 876 C81.85 876 72 866.15 72 854 L72 620 C72 607.85 81.85 598 94 598 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-miterlimit="10"/>
+    </g>
+    <path d="M118 666 L962 666 C969.732 666 976 672.268 976 680 L976 844 C976 851.732 969.732 858 962 858 L118 858 C110.268 858 104 851.732 104 844 L104 680 C104 672.268 110.268 666 118 666 Z" fill="#f8fafc" stroke="#e2e8f0" stroke-miterlimit="10"/>
+    <path d="M141 692 L255 692 C259.971 692 264 696.029 264 701 L264 701 C264 705.971 259.971 710 255 710 L141 710 C136.029 710 132 705.971 132 701 L132 701 C132 696.029 136.029 692 141 692 Z" fill="#dbeafe"/>
+    <path d="M137 724 L437 724 C439.761 724 442 726.239 442 729 L442 737 C442 739.761 439.761 742 437 742 L137 742 C134.239 742 132 739.761 132 737 L132 729 C132 726.239 134.239 724 137 724 Z" fill="#0f172a"/>
+    <path d="M137 750 L367 750 C369.761 750 372 752.239 372 755 L372 763 C372 765.761 369.761 768 367 768 L137 768 C134.239 768 132 765.761 132 763 L132 755 C132 752.239 134.239 750 137 750 Z" fill="#0f172a"/>
+    <path d="M137 782 L407 782 C409.761 782 412 784.239 412 787 L412 787 C412 789.761 409.761 792 407 792 L137 792 C134.239 792 132 789.761 132 787 L132 787 C132 784.239 134.239 782 137 782 Z" fill="#cbd5e1"/>
+    <path d="M137 800 L337 800 C339.761 800 342 802.239 342 805 L342 805 C342 807.761 339.761 810 337 810 L137 810 C134.239 810 132 807.761 132 805 L132 805 C132 802.239 134.239 800 137 800 Z" fill="#cbd5e1"/>
+    <path d="M140 822 L252 822 C256.418 822 260 825.582 260 830 L260 846 C260 850.418 256.418 854 252 854 L140 854 C135.582 854 132 850.418 132 846 L132 830 C132 825.582 135.582 822 140 822 Z" fill="#2563eb"/>
+    <path d="M280 822 L372 822 C376.418 822 380 825.582 380 830 L380 846 C380 850.418 376.418 854 372 854 L280 854 C275.582 854 272 850.418 272 846 L272 830 C272 825.582 275.582 822 280 822 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" stroke-miterlimit="10"/>
+    <path d="M570 686 L934 686 C941.732 686 948 692.268 948 700 L948 824 C948 831.732 941.732 838 934 838 L570 838 C562.268 838 556 831.732 556 824 L556 700 C556 692.268 562.268 686 570 686 Z" fill="url(#linear-gradient-3)" stroke="#bfdbfe" stroke-width="1.5" stroke-miterlimit="10"/>
+    <path d="M590 718 L790 718 C795.523 718 800 722.477 800 728 L800 796 C800 801.523 795.523 806 790 806 L590 806 C584.477 806 580 801.523 580 796 L580 728 C580 722.477 584.477 718 590 718 Z" fill="#ffffff" stroke="#dbeafe" stroke-miterlimit="10"/>
+    <path d="M608 748 L622 748 C625.314 748 628 750.686 628 754 L628 784 C628 787.314 625.314 790 622 790 L608 790 C604.686 790 602 787.314 602 784 L602 754 C602 750.686 604.686 748 608 748 Z" fill="#93c5fd"/>
+    <path d="M646 734 L660 734 C663.314 734 666 736.686 666 740 L666 784 C666 787.314 663.314 790 660 790 L646 790 C642.686 790 640 787.314 640 784 L640 740 C640 736.686 642.686 734 646 734 Z" fill="#60a5fa"/>
+    <path d="M684 756 L698 756 C701.314 756 704 758.686 704 762 L704 784 C704 787.314 701.314 790 698 790 L684 790 C680.686 790 678 787.314 678 784 L678 762 C678 758.686 680.686 756 684 756 Z" fill="#3b82f6"/>
+    <path d="M722 724 L736 724 C739.314 724 742 726.686 742 730 L742 784 C742 787.314 739.314 790 736 790 L722 790 C718.686 790 716 787.314 716 784 L716 730 C716 726.686 718.686 724 722 724 Z" fill="#2563eb"/>
+    <path d="M760 740 L774 740 C777.314 740 780 742.686 780 746 L780 784 C780 787.314 777.314 790 774 790 L760 790 C756.686 790 754 787.314 754 784 L754 746 C754 742.686 756.686 740 760 740 Z" fill="#4f46e5"/>
+    <path d="M826 718 L916 718 C921.523 718 926 722.477 926 728 L926 796 C926 801.523 921.523 806 916 806 L826 806 C820.477 806 816 801.523 816 796 L816 728 C816 722.477 820.477 718 826 718 Z" fill="#ffffff" stroke="#dbeafe" stroke-miterlimit="10"/>
+    <path d="M825 672 L945 672 C954.389 672 962 679.611 962 689 L962 689 C962 698.389 954.389 706 945 706 L825 706 C815.611 706 808 698.389 808 689 L808 689 C808 679.611 815.611 672 825 672 Z" fill="#10b981"/>
+    <g filter="url(#filter-3)">
+      <path id="Benefit_Card_1" data-name="Benefit Card 1" d="M90 922 L350 922 C359.941 922 368 930.059 368 940 L368 1076 C368 1085.941 359.941 1094 350 1094 L90 1094 C80.059 1094 72 1085.941 72 1076 L72 940 C72 930.059 80.059 922 90 922 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" stroke-miterlimit="10"/>
+    </g>
+    <circle cx="118" cy="966" r="22" fill="#eff6ff"/>
+    <polygon id="Bolt_Icon" data-name="Bolt Icon" points="120,953 111,967 118,967 116,979 126,964 119,964" fill="#2563eb"/>
+    <g filter="url(#filter-4)">
+      <path id="Benefit_Card_2" data-name="Benefit Card 2" d="M410 922 L670 922 C679.941 922 688 930.059 688 940 L688 1076 C688 1085.941 679.941 1094 670 1094 L410 1094 C400.059 1094 392 1085.941 392 1076 L392 940 C392 930.059 400.059 922 410 922 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" stroke-miterlimit="10"/>
+    </g>
+    <circle cx="438" cy="966" r="22" fill="#ecfdf5"/>
+    <polyline id="Check_Icon" data-name="Check Icon" points="430,966 436,972 447,959" fill="none" stroke="#059669" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g filter="url(#filter-5)">
+      <path id="Benefit_Card_3" data-name="Benefit Card 3" d="M730 922 L990 922 C999.941 922 1008 930.059 1008 940 L1008 1076 C1008 1085.941 999.941 1094 990 1094 L730 1094 C720.059 1094 712 1085.941 712 1076 L712 940 C712 930.059 720.059 922 730 922 Z" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5" stroke-miterlimit="10"/>
+    </g>
+    <circle cx="758" cy="966" r="22" fill="#eef2ff"/>
+    <circle cx="758" cy="966" r="11" fill="none" stroke="#4f46e5" stroke-width="2.2" stroke-miterlimit="10"/>
+    <ellipse cx="758" cy="966" rx="5" ry="11" fill="none" stroke="#4f46e5" stroke-width="1.8" stroke-miterlimit="10"/>
+    <line x1="747" y1="966" x2="769" y2="966" fill="none" stroke="#4f46e5" stroke-width="1.8" stroke-miterlimit="10"/>
+    <path d="M841 734 L901 734 C905.418 734 909 737.582 909 742 L909 742 C909 746.418 905.418 750 901 750 L841 750 C836.582 750 833 746.418 833 742 L833 742 C833 737.582 836.582 734 841 734 Z" fill="#ffffff"/>
+    <path d="M838 760 L904 760 C906.761 760 909 762.239 909 765 L909 765 C909 767.761 906.761 770 904 770 L838 770 C835.239 770 833 767.761 833 765 L833 765 C833 762.239 835.239 760 838 760 Z" fill="#dbeafe"/>
+    <path d="M837 778 L885 778 C887.209 778 889 779.791 889 782 L889 782 C889 784.209 887.209 786 885 786 L837 786 C834.791 786 833 784.209 833 782 L833 782 C833 779.791 834.791 778 837 778 Z" fill="#cbd5e1"/>
+    <g filter="url(#filter-6)">
+      <path id="CTA_Banner_Card" data-name="CTA Banner Card" d="M96 1126 L984 1126 C997.255 1126 1008 1136.745 1008 1150 L1008 1254 C1008 1267.255 997.255 1278 984 1278 L96 1278 C82.745 1278 72 1267.255 72 1254 L72 1150 C72 1136.745 82.745 1126 96 1126 Z" fill="url(#linear-gradient-4)"/>
+    </g>
+    <path id="CTA_Button" data-name="CTA Button" d="M708 1158 L954 1158 C961.732 1158 968 1164.268 968 1172 L968 1208 C968 1215.732 961.732 1222 954 1222 L708 1222 C700.268 1222 694 1215.732 694 1208 L694 1172 C694 1164.268 700.268 1158 708 1158 Z" fill="url(#linear-gradient-5)"/>
+    <text transform="matrix(1 0 0 1 72 342)" x="0" y="23.25" xml:space="preserve" font-family="Inter, sans-serif" font-size="24" fill="#475569"><tspan x="0" y="23.25">Dari ide menjadi website siap online hanya dengan mengetik</tspan><tspan x="0" y="59.25">perintah bahasa sehari-hari. Dipandu praktis untuk pemula.</tspan></text>
+    <text transform="matrix(1 0 0 1 164 508)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="20" font-weight="500" fill="#334155"><tspan x="0" y="0">Buatkan website bisnis yang rapi, modern &amp; siap pakai...</tspan></text>
+    <text transform="matrix(1 0 0 1 893 508)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="19" font-weight="600" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">Generate Web</tspan></text>
+    <text transform="matrix(1 0 0 1 540 579)" x="0.325" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1d4ed8" letter-spacing="0.65" text-anchor="middle"><tspan x="0.325" y="0">AI OTOMATIS MEMBUATKAN</tspan></text>
+    <text transform="matrix(1 0 0 1 885 694)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">Siap Online!</tspan></text>
+    <text transform="matrix(1 0 0 1 96 1020)" x="0" y="0" xml:space="preserve" font-family="&apos;Segoe UI&apos;, sans-serif" font-size="22" font-weight="bold" fill="#0f172a"><tspan x="0" y="0">Cepat &amp; Praktis</tspan></text>
+    <text transform="matrix(1 0 0 1 96 1032)" x="0" y="15.5" xml:space="preserve" font-family="Inter, sans-serif" font-size="16" fill="#475569"><tspan x="0" y="15.5">Website jadi dalam hitungan</tspan><tspan x="0" y="39.5">jam, bukan berminggu-minggu.</tspan></text>
+    <text transform="matrix(1 0 0 1 416 1020)" x="0" y="0" xml:space="preserve" font-family="&apos;Segoe UI&apos;, sans-serif" font-size="22" font-weight="bold" fill="#0f172a"><tspan x="0" y="0">Ramah Non-IT</tspan></text>
+    <text transform="matrix(1 0 0 1 416 1032)" x="0" y="15.5" xml:space="preserve" font-family="Inter, sans-serif" font-size="16" fill="#475569"><tspan x="0" y="15.5">Belajar dari nol tanpa perlu hafal</tspan><tspan x="0" y="39.5">kode pemrograman.</tspan></text>
+    <text transform="matrix(1 0 0 1 736 1020)" x="0" y="0" xml:space="preserve" font-family="&apos;Segoe UI&apos;, sans-serif" font-size="22" font-weight="bold" fill="#0f172a"><tspan x="0" y="0">Langsung Tayang</tspan></text>
+    <text transform="matrix(1 0 0 1 736 1032)" x="0" y="15.5" xml:space="preserve" font-family="Inter, sans-serif" font-size="16" fill="#475569"><tspan x="0" y="15.5">Termasuk panduan domain,</tspan><tspan x="0" y="39.5">hosting gratis &amp; publish online.</tspan></text>
+    <text transform="matrix(1 0 0 1 106 1166)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#60a5fa" letter-spacing="0.75"><tspan x="0" y="0">PENDAFTARAN BATCH TERBARU DIBUKA</tspan></text>
+    <text transform="matrix(1 0 0 1 106 1206)" x="0" y="0" xml:space="preserve" font-family="&apos;Segoe UI&apos;, sans-serif" font-size="30" font-weight="bold" fill="#ffffff" letter-spacing="-0.45"><tspan x="0" y="0">Mulai Bangun Website Pertamamu</tspan></text>
+    <text transform="matrix(1 0 0 1 106 1242)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="17" fill="#cbd5e1"><tspan x="0" y="0">Video HD + Live Praktek + Koleksi Template Prompt AI</tspan></text>
+    <text transform="matrix(1 0 0 1 831 1197)" x="0" y="0" xml:space="preserve" font-family="&apos;Segoe UI&apos;, sans-serif" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle"><tspan x="0" y="0">Daftar Sekarang →</tspan></text>
+    <text transform="matrix(1 0 0 1 831 1248)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#94a3b8" text-anchor="middle"><tspan x="0" y="0">Kuota terbatas • Akses selamanya</tspan></text>
+    <path id="Headline_Accent_Underline" data-name="Headline Accent Underline" d="M423.5 310 L660.5 310 C662.433 310 664 311.567 664 313.5 L664 313.5 C664 315.433 662.433 317 660.5 317 L423.5 317 C421.567 317 420 315.433 420 313.5 L420 313.5 C420 311.567 421.567 310 423.5 310 Z" fill="#bfdbfe"/>
+    <path id="Browser_Topbar_Fill" data-name="Browser Topbar Fill" d="M73.5 648 L73.5 620 C73.5 608 82.5 599.5 94 599.5 L986 599.5 C997.5 599.5 1006.5 608 1006.5 620 L1006.5 648 Z" fill="#f1f5f9"/>
+    <path id="Badge_Left_Pill" data-name="Badge Left Pill" d="M94 62 L428 62 C440.15 62 450 71.85 450 84 L450 84 C450 96.15 440.15 106 428 106 L94 106 C81.85 106 72 96.15 72 84 L72 84 C72 71.85 81.85 62 94 62 Z" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" stroke-miterlimit="10"/>
+    <path id="Badge_Right_Pill" data-name="Badge Right Pill" d="M804 62 L986 62 C998.15 62 1008 71.85 1008 84 L1008 84 C1008 96.15 998.15 106 986 106 L804 106 C791.85 106 782 96.15 782 84 L782 84 C782 71.85 791.85 62 804 62 Z" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1.5" stroke-miterlimit="10"/>
+    <polygon id="Sparkle_Icon_Top" data-name="Sparkle Icon Top" points="100,73 103,81 111,84 103,87 100,95 97,87 89,84 97,81" fill="#2563eb"/>
+    <circle id="Green_Dot" data-name="Green Dot" cx="809" cy="84" r="5" fill="#10b981"/>
+    <line x1="72" y1="648" x2="1008" y2="648" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-miterlimit="10"/>
+    <circle cx="104" cy="624" r="6" fill="#fca5a5"/>
+    <circle cx="124" cy="624" r="6" fill="#fcd34d"/>
+    <circle cx="144" cy="624" r="6" fill="#6ee7b7"/>
+    <path d="M358 610 L722 610 C726.418 610 730 613.582 730 618 L730 630 C730 634.418 726.418 638 722 638 L358 638 C353.582 638 350 634.418 350 630 L350 618 C350 613.582 353.582 610 358 610 Z" fill="#ffffff" stroke="#e2e8f0" stroke-miterlimit="10"/>
+    <circle cx="369" cy="624" r="5" fill="#10b981"/>
+    <text transform="matrix(1 0 0 1 122 90)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="17" font-weight="600" fill="#1d4ed8" letter-spacing="0.68"><tspan x="0" y="0">KELAS ONLINE • KHUSUS PEMULA</tspan></text>
+    <text transform="matrix(1 0 0 1 824 90)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="17" font-weight="600" fill="#047857"><tspan x="0" y="0">Tanpa Perlu Coding</tspan></text>
+    <text transform="matrix(1 0 0 1 72 222)" x="0" y="0" xml:space="preserve" font-family="&apos;Segoe UI&apos;, sans-serif" font-size="66" font-weight="bold" fill="#0f172a" letter-spacing="-1.32"><tspan x="0" y="0">Bikin Website</tspan><tspan x="0" y="78">Profesional </tspan><tspan x="351.607" y="78" fill="#2563eb">Pakai AI</tspan></text>
+    <text transform="matrix(1 0 0 1 384 629)" x="0" y="0" xml:space="preserve" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#475569"><tspan x="0" y="0">websitepertamamu.com</tspan></text>
+  </g>
+</svg>
